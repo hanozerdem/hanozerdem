@@ -45,12 +45,6 @@ A data analysis project exploring the relationship between Istanbul weather cond
 - Repo: https://github.com/hanozerdem/stream-weather-insights
 - Tech: Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
-## CV Highlights
-
-- Software Developer Intern at RoofStacks, building React frontend modules and .NET 8 REST APIs for an enterprise Campaign Management System.
-- Built an explainable malware detection pipeline for PDF, DOC/DOCX, and ZIP files using static feature extraction, Qwen2.5-7B-Instruct, QLoRA, Hugging Face, and PyTorch.
-- Deployed a multi-tier AWS OCR document scanner with VPC networking, ALB, WAF, private EC2 Flask server, S3, RDS PostgreSQL, IAM, SSM, and Tesseract.js.
-- Designed a vulnerable and patched OT security interface to analyze SQL Injection, SSRF, XXE, IDOR, and insecure file upload scenarios.
 
 ## Currently
 
