@@ -1,42 +1,64 @@
-# Merhaba, ben Hanoz 👋
+# Hi, I'm Han Ozerdem 👋
 
-Yazılım geliştirme, web teknolojileri ve kullanıcı odaklı projeler üzerine çalışıyorum.  
-Full-stack uygulamalar, veri odaklı analizler ve AI destekli ürün fikirlerini gerçek projelere dönüştürmeye odaklanıyorum.
+Computer Science and Engineering graduate from Sabanci University, focused on full-stack development, AI, cloud systems, and cybersecurity. I enjoy building practical software that connects clean frontend experiences, reliable backend APIs, databases, cloud infrastructure, and applied AI/security workflows.
 
-## 🛠 Tech Stack
+## Focus Areas
 
-- Frontend: HTML, CSS, JavaScript, React, Next.js, Tailwind CSS
-- Backend: Node.js, NestJS, REST API, gRPC
-- Database: PostgreSQL, MongoDB, MySQL, Prisma
-- Tools: Git, GitHub, Docker, VS Code
-- Learning: TypeScript, Next.js, microservices, AI integrations
+- Full-stack web applications with React, Next.js, .NET, NestJS, and REST APIs
+- Cloud-backed systems on AWS with secure networking and database integration
+- Applied AI, OCR, LLM fine-tuning, malware analysis, and cybersecurity testing
+- Production-oriented teamwork with agile workflows, code reviews, and API integration
 
-## 🚀 Öne Çıkan Projeler
+## Tech Stack
 
-### 1. DevTrack
-Developer ekipleri için workspace, proje, görev, Kanban board, yorumlar ve dashboard metriklerini tek panelde toplayan full-stack proje yönetim uygulaması.
+- Languages: JavaScript, TypeScript, Python, C#, Java, C++, SQL
+- Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS, Tesseract.js
+- Backend: .NET 8, ASP.NET Core, NestJS, Flask, Django, Spring Boot, REST APIs, gRPC
+- Databases: PostgreSQL, MySQL, MongoDB, Prisma
+- Cloud & DevOps: AWS VPC, EC2, ALB, WAF, S3, RDS, IAM, SSM, CloudWatch, Docker
+- AI & Security: PyTorch, Hugging Face, QLoRA, LLM fine-tuning, malware detection, secure coding
+- Tools: Git, GitHub, Postman, VS Code, Google Colab
+
+## Featured Projects
+
+### DevTrack
+A full-stack project management dashboard for developer teams, including workspaces, projects, tasks, Kanban boards, comments, activity feeds, and dashboard metrics.
 
 - Repo: https://github.com/hanozerdem/DevTrack
 - Tech: Next.js, TypeScript, NestJS, PostgreSQL, Prisma, Docker
 
-### 2. ResumeRadar
-CV'leri iş ilanlarıyla karşılaştıran; match score, skill gap, ATS önerileri ve analiz geçmişi sunan AI destekli resume analyzer.
+### ResumeRadar
+An AI-powered resume analyzer that scores CVs against job descriptions and returns match reports, skill gaps, ATS guidance, recommendations, and analysis history.
 
 - Repo: https://github.com/hanozerdem/ResumeRadar
 - Tech: Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Groq API
 
-### 3. SneakPeek
-Mikroservis mimarisiyle geliştirilen full-stack e-commerce platformu; ürün, sepet, sipariş, ödeme ve bildirim servislerini bir araya getiriyor.
+### SneakPeek
+A full-stack e-commerce platform built with microservice architecture, API gateway communication, event-driven services, and separate relational/document database models.
 
 - Repo: https://github.com/hanozerdem/SneakPeek
 - Tech: Next.js, Tailwind CSS, NestJS, gRPC, Kafka, MySQL, MongoDB, Docker
 
-## 📊 GitHub Stats
+### Stream Weather Insights
+A data analysis project exploring the relationship between Istanbul weather conditions and streaming habits through preprocessing, statistical analysis, and visualizations.
 
-![Hanoz's GitHub stats](https://github-readme-stats.vercel.app/api?username=hanozerdem&show_icons=true&theme=tokyonight)
+- Repo: https://github.com/hanozerdem/stream-weather-insights
+- Tech: Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+
+## CV Highlights
+
+- Software Developer Intern at RoofStacks, building React frontend modules and .NET 8 REST APIs for an enterprise Campaign Management System.
+- Built an explainable malware detection pipeline for PDF, DOC/DOCX, and ZIP files using static feature extraction, Qwen2.5-7B-Instruct, QLoRA, Hugging Face, and PyTorch.
+- Deployed a multi-tier AWS OCR document scanner with VPC networking, ALB, WAF, private EC2 Flask server, S3, RDS PostgreSQL, IAM, SSM, and Tesseract.js.
+- Designed a vulnerable and patched OT security interface to analyze SQL Injection, SSRF, XXE, IDOR, and insecure file upload scenarios.
+
+## GitHub Stats
+
+![Han's GitHub stats](https://github-readme-stats.vercel.app/api?username=hanozerdem&show_icons=true&theme=tokyonight)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hanozerdem&layout=compact&theme=tokyonight)
 
-## 📫 Bana Ulaş
+## Contact
 
 - GitHub: https://github.com/hanozerdem
+- LinkedIn: https://linkedin.com/in/han-ozerdem
