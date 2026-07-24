@@ -52,11 +52,11 @@ A data analysis project exploring the relationship between Istanbul weather cond
 - Deployed a multi-tier AWS OCR document scanner with VPC networking, ALB, WAF, private EC2 Flask server, S3, RDS PostgreSQL, IAM, SSM, and Tesseract.js.
 - Designed a vulnerable and patched OT security interface to analyze SQL Injection, SSRF, XXE, IDOR, and insecure file upload scenarios.
 
-## GitHub Stats
+## Currently
 
-![Han's GitHub stats](https://github-readme-stats.vercel.app/api?username=hanozerdem&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hanozerdem&layout=compact&theme=tokyonight)
+- Improving full-stack portfolio projects with production-ready API, database, and Docker workflows.
+- Exploring applied AI and cybersecurity workflows around document analysis, malware detection, and cloud systems.
+- Looking for opportunities to contribute to real-world software engineering teams.
 
 ## Contact
 
